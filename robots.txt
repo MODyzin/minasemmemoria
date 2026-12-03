@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://modyzin.github.io/minasemmemoria/sitemap.xml

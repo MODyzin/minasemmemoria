@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore um catálogo de museus de Minas Gerais. Pesquise, filtre e organize espaços que preservam a história e a cultura mineira.">
+    <meta name="author" content="Minas em Memória">
+    <meta name="robots" content="index, follow">
+    <title>Catálogo de museus | Minas em Memória</title>
+    <link rel="canonical" href="https://modyzin.github.io/minasemmemoria/catalogo.html">
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="catalogo.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+        <div class="topo-conteudo">
+            <a class="marca" href="index.html" aria-label="Minas em Memória - página inicial">
+                <span class="marca-simbolo" aria-hidden="true">MM</span>
+                <span>Minas em <strong>Memória</strong></span>
+            </a>
+            <nav aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html#museus">Museus</a></li>
+                    <li><a href="index.html#peiro">Peirópolis</a></li>
+                    <li><a href="index.html#roteiro">Roteiro</a></li>
+                    <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+                    <li><a href="sobre.html">Sobre o projeto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <section class="catalogo-abertura">
+            <p class="sobretitulo">MINAS GERAIS • HISTÓRIA • CULTURA</p>
+            <h1>Catálogo de <span>museus</span></h1>
+            <p>Encontre espaços que guardam diferentes histórias de Minas. Use a busca e os filtros para explorar a seleção.</p>
+        </section>
+        <section class="secao catalogo-secao" aria-labelledby="catalogo-titulo">
+            <div class="titulo-secao">
+                <div>
+                    <p class="sobretitulo">EXPLORE A SELEÇÃO</p>
+                    <h2 id="catalogo-titulo">Museus para conhecer</h2>
+                </div>
+                <p class="nota-secao">Informações organizadas em um catálogo dinâmico.</p>
+            </div>
+            <form class="catalogo-filtros" id="filtros">
+                <div>
+                    <label for="busca">Buscar por nome, cidade ou palavra-chave</label>
+                    <input type="search" id="busca" name="busca" placeholder="Ex.: Ouro Preto, arte, história">
+                </div>
+                <div>
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" name="categoria"><option value="">Todas as categorias</option></select>
+                </div>
+                <div>
+                    <label for="cidade">Cidade</label>
+                    <select id="cidade" name="cidade"><option value="">Todas as cidades</option></select>
+                </div>
+                <div>
+                    <label for="ordem">Ordenar por</label>
+                    <select id="ordem" name="ordem">
+                        <option value="nome">Nome (A–Z)</option>
+                        <option value="cidade">Cidade (A–Z)</option>
+                        <option value="categoria">Categoria</option>
+                    </select>
+                </div>
+            </form>
+            <p class="catalogo-resumo" id="resumo" aria-live="polite">Carregando o catálogo...</p>
+            <div class="grade-museus" id="lista" aria-label="Lista de museus"></div>
+            <p class="catalogo-vazio" id="vazio" hidden>Nenhum museu encontrado com esses filtros. Tente outra busca.</p>
+        </section>
+    </main>
+    <template id="modelo-museu">
+        <article class="cartao cartao-catalogo">
+            <figure>
+                <img class="imagem-museu" src="" alt="" width="640" height="420" loading="lazy">
+                <figcaption class="categoria-museu"></figcaption>
+            </figure>
+            <div class="cartao-conteudo">
+                <span class="numero identificador"></span>
+                <h3 class="nome-museu"></h3>
+                <p class="descricao-museu"></p>
+                <p class="local local-museu"></p>
+                <p class="tags-museu"></p>
+                <a class="mapa link-mapa" href="" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+                <button class="botao-favorito" type="button" aria-pressed="false">☆ Favoritar</button>
+            </div>
+        </article>
+    </template>
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <p class="rodape-marca">Minas em Memória</p>
+            <p>Um olhar sobre os espaços que preservam nossas histórias.</p>
+            <p><a href="index.html">Voltar à página inicial</a></p>
+            <p><small>Trabalho acadêmico • IFTM – Campus Uberaba Parque Tecnológico</small></p>
+        </div>
+    </footer>
+</body>
+</html>
